@@ -1,8 +1,8 @@
 class Onec < Formula
   desc "OpenNEC antenna simulator"
   homepage "https://github.com/maurymarkowitz/OpenNEC"
-  url "https://github.com/maurymarkowitz/OpenNEC/archive/refs/tags/v.2.4.2.tar.gz"
-  sha256 "1f1f47f262fad14b9c7572845fe795fbd517dfbaba22a2641cffd4bda0149153"
+  url "https://github.com/maurymarkowitz/OpenNEC/archive/refs/tags/v.2.4.3.tar.gz"
+  sha256 "9012cb2029e9a241f9e49f95f7b4d88dc0885121937c0f993ab8fa4324615d3b"
   license "MIT"
 
   def install
